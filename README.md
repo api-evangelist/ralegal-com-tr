@@ -64,5 +64,127 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-RA Legal Intake is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://ralegal.com.tr/
+RA Legal is a law firm in Şişli, Istanbul, founded in 2018. It represents international investors in Turkish citizenship by investment and related property, banking, residence and corporate matters. The firm, led by Av. Rüzgar Sevimli, provides legal consultancy, due diligence, and litigation services for foreign buyers seeking Turkish citizenship through investment.
+
+**Areas:** Company · Law · Turkish Citizenship · Investment · Legal Services · Istanbul
+
+## RA Legal Intake on APIs.io
+
+Everything profiled for RA Legal Intake is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ralegal-com-tr/](https://apis.io/providers/ralegal-com-tr/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [RA Legal Intake Guides API](https://apis.io/apis/ralegal-com-tr/ralegal-com-tr-guides-api/) — Search the published guides.
+- [RA Legal Intake Reference API](https://apis.io/apis/ralegal-com-tr/ralegal-com-tr-reference-api/) — Published files.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [RA Legal Intake Agentic Access](https://apis.io/agentic-access/ralegal-com-tr/ralegal-com-tr-agentic-access/)
+
+#### JSON Schema (4)
+
+The data models the API reads and writes.
+
+- [Answer](https://apis.io/schemas/ralegal-com-tr/ralegal-com-tr-answer/)
+- [Failure](https://apis.io/schemas/ralegal-com-tr/ralegal-com-tr-failure/)
+- [Question](https://apis.io/schemas/ralegal-com-tr/ralegal-com-tr-question/)
+- [Site](https://apis.io/schemas/ralegal-com-tr/ralegal-com-tr-site/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ralegal Com Tr Context](https://apis.io/jsonld/ralegal-com-tr/ralegal-com-tr-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RA Legal Intake API Rules](https://apis.io/rules/ralegal-com-tr/ralegal-com-tr-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [RA Legal Intake Domain Security](https://apis.io/security/ralegal-com-tr/ralegal-com-tr-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [RA Legal Intake Plans Pricing](https://apis.io/plans/ralegal-com-tr/ralegal-com-tr-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://ralegal.com.tr/)
+- [API reference](https://ralegal.com.tr/developers)
+- [Terms of service](https://ralegal.com.tr/legal/terms)
+- [Privacy policy](https://ralegal.com.tr/legal/privacy)
+
+## API Evangelist rating
+
+**Kin Score 41.8** — developing · rubric 0.30.0 · scored 2026-12-30
+
+| Facet | Score |
+|---|---|
+| Discoverability | 85.7 |
+| Contract quality | 64.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 7.1 |
+| Access clarity | 32.3 |
+
+**Agent readiness 42.0** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 12.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ralegal-com-tr/](https://apis.io/providers/ralegal-com-tr/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for RA Legal Intake: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ralegal-com-tr/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
